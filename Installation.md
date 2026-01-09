@@ -7,6 +7,6 @@ Step 3: Extract the file <br />
 Step 4: Open Chrome and go to `chrome://extensions/` <br />
 Step 5: Enable "Developer mode" in the top right <br />
 Step 6: Click "Load unpacked" <br />
-Step 7: Select the extracted extension folder <br />
-
+Step 7: Select the extracted extension folder <br /><br /><br />
+Now go to [setting up](https://github.com/Will10145/YouTube-Reasoner/wiki/Setting-Up)!
 
